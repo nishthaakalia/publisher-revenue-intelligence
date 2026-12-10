@@ -1,0 +1,30 @@
+[
+ {
+  "repo": "publisher-revenue-intelligence",
+  "title": "Publisher Revenue & Commission Intelligence",
+  "role": "Account Management & AdTech Operations Intern, Pantech ZS",
+  "skills": "SQL KPI analysis, commission reconciliation, executive dashboards, Advanced Excel",
+  "blurb": "SQL (SQLite) KPI layer over a synthetic ad-network ledger: publisher revenue, eCPM, fill rate, commission reconciliation and performance-gap flags, with an executive dashboard and an Excel report pack."
+ },
+ {
+  "repo": "client-portfolio-analytics",
+  "title": "Client Portfolio Analytics",
+  "role": "Creative Strategist Intern, Porcellia",
+  "skills": "Pandas data cleaning and validation, client segmentation, portfolio health dashboards",
+  "blurb": "Pandas validation pipeline, RFM and k-means client segmentation, cohort retention and revenue concentration on the public UCI Online Retail II dataset, with Tableau-ready extracts."
+ },
+ {
+  "repo": "market-trend-intelligence",
+  "title": "Market & Competitor Trend Intelligence",
+  "role": "Content Strategist Intern, Elation",
+  "skills": "market trend analysis, competitor benchmarking, audience behaviour, research briefs",
+  "blurb": "Share-of-attention, momentum, seasonality and audience-device analysis of competing product categories from public Wikimedia pageviews, with an auto-generated strategic brief."
+ },
+ {
+  "repo": "social-campaign-analytics",
+  "title": "Social Campaign Performance Analytics",
+  "role": "Social Media Manager Intern, Social Zappy",
+  "skills": "campaign performance metrics, audience trends, content strategy recommendations",
+  "blurb": "Engagement analysis of 500 brand posts (public UCI Facebook Metrics dataset): content type, timing, paid vs organic uplift with bootstrap CIs, and a cross-validated engagement model."
+ }
+]

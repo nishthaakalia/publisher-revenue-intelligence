@@ -1,0 +1,15 @@
+campaign_id,advertiser_vertical,pricing_model,rate
+CMP-01,EdTech,CPM,1.294
+CMP-02,FMCG,CPM,3.073
+CMP-03,Travel,CPC,0.244
+CMP-04,Travel,CPC,0.326
+CMP-05,Gaming,CPC,0.544
+CMP-06,Travel,CPM,1.322
+CMP-07,Travel,CPM,1.879
+CMP-08,Auto,CPC,0.539
+CMP-09,Fintech,CPM,1.063
+CMP-10,Gaming,CPM,1.03
+CMP-11,Fintech,CPC,0.45
+CMP-12,FMCG,CPM,3.032
+CMP-13,FMCG,CPM,1.835
+CMP-14,Gaming,CPM,2.708

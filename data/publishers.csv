@@ -1,0 +1,49 @@
+publisher_id,vertical,region,tier,account_manager,revenue_share
+PUB-001,Education,US,Bronze,AM-4,0.6
+PUB-002,Gaming,US,Bronze,AM-3,0.6
+PUB-003,News & Media,IN,Bronze,AM-4,0.6
+PUB-004,Lifestyle,US,Silver,AM-4,0.65
+PUB-005,Finance,US,Gold,AM-3,0.7
+PUB-006,Finance,IN,Bronze,AM-2,0.6
+PUB-007,News & Media,IN,Gold,AM-4,0.7
+PUB-008,Finance,SEA,Silver,AM-2,0.65
+PUB-009,Lifestyle,EU,Silver,AM-4,0.65
+PUB-010,Finance,EU,Bronze,AM-2,0.6
+PUB-011,Technology,IN,Silver,AM-1,0.65
+PUB-012,Technology,SEA,Gold,AM-1,0.7
+PUB-013,Technology,US,Gold,AM-2,0.7
+PUB-014,Education,US,Silver,AM-3,0.65
+PUB-015,Technology,SEA,Silver,AM-2,0.65
+PUB-016,Gaming,IN,Silver,AM-4,0.65
+PUB-017,Education,EU,Silver,AM-2,0.65
+PUB-018,Lifestyle,IN,Bronze,AM-2,0.6
+PUB-019,News & Media,IN,Bronze,AM-2,0.6
+PUB-020,Gaming,EU,Gold,AM-3,0.7
+PUB-021,News & Media,IN,Bronze,AM-1,0.6
+PUB-022,Education,US,Bronze,AM-4,0.6
+PUB-023,Technology,US,Silver,AM-4,0.65
+PUB-024,Education,IN,Bronze,AM-3,0.6
+PUB-025,Gaming,EU,Silver,AM-3,0.65
+PUB-026,Lifestyle,US,Bronze,AM-3,0.6
+PUB-027,Lifestyle,EU,Gold,AM-2,0.7
+PUB-028,Technology,US,Silver,AM-4,0.65
+PUB-029,News & Media,US,Bronze,AM-1,0.6
+PUB-030,Lifestyle,US,Gold,AM-1,0.7
+PUB-031,Lifestyle,US,Silver,AM-2,0.65
+PUB-032,Technology,EU,Silver,AM-3,0.65
+PUB-033,Lifestyle,US,Bronze,AM-3,0.6
+PUB-034,Finance,US,Gold,AM-3,0.7
+PUB-035,Finance,IN,Silver,AM-4,0.65
+PUB-036,Finance,EU,Bronze,AM-4,0.6
+PUB-037,News & Media,US,Silver,AM-4,0.65
+PUB-038,Gaming,IN,Silver,AM-2,0.65
+PUB-039,News & Media,US,Bronze,AM-3,0.6
+PUB-040,Gaming,IN,Silver,AM-3,0.65
+PUB-041,Education,SEA,Bronze,AM-3,0.6
+PUB-042,Lifestyle,SEA,Gold,AM-3,0.7
+PUB-043,News & Media,IN,Silver,AM-3,0.65
+PUB-044,Finance,US,Gold,AM-2,0.7
+PUB-045,Gaming,EU,Gold,AM-1,0.7
+PUB-046,Lifestyle,IN,Silver,AM-1,0.65
+PUB-047,Technology,US,Gold,AM-1,0.7
+PUB-048,News & Media,US,Silver,AM-2,0.65
